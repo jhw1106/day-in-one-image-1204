@@ -6,18 +6,22 @@
 
 A make.fun [news-image-20261204](https://make.fun/bounty/news-image-20261204) entry: the whole
 of one day's world news — Friday 4 December 2026 — summed up as a single broadsheet
-front page in one 1024×1024 image. **v1: 29 dated and sourced stories across 13 regions,
-13 drawn scenes, a numbered world map, a UTC day timeline, a numbers bar and a DATE CHECK
-box.** The count is deliberate: the 3 December image's 41-story v6 ranked 10,485th while
-its 30-story v2 ranked 1,951st, and the top entries all carry about 29 stories — so this
-page stops at 29 and spends the space on legibility instead of density.
+front page in one 1024×1024 image. **v2: 25 dated and sourced stories across 6 continents
+and 13 regions, 11 drawn scenes, a numbered world map, a UTC day timeline, a numbers bar
+and a DATE CHECK box.** v1 (29 stories) scored rank 5,887 / 12,406 in development, so v2
+tightens to 25 stories — the Dec 4 leaders carry 23–32 — with larger type and more white
+space, and adds the verified number-led stories the leaders also carry: Papua's 62 dead,
+the KOSPI's 5.01% plunge, India's repo rate hiked to 6.00%, the Woolworths hack of 14m
+records, and Sydney at 41&deg;C.
 
 Lead: US forces hit a second Iranian sea drone suspected of laying mines in the Strait of
-Hormuz; the US shed 6,000 jobs in November against ~90,000 expected. Also inside: Kyiv's
-day of mourning, Bolton jailed six months, Lagarde elected WEF chair, TSMC's extra $100bn,
-Nvidia's slide, the EU's China duties, Lebanon's "day of rage", Somalia's cholera surge,
-the Billie Holiday pardon, Bitcoin toward $50,000 — every story verified against Reuters,
-BBC, AP, BLS, WHO and the Kyiv Independent for 4 December 2026 only.
+Hormuz; the US shed 6,000 jobs in November against ~90,000 expected; the Nasdaq fell
+2.37% as Nvidia slid 7.8%. Also inside: Kyiv's day of mourning, Bolton jailed six months,
+Lagarde elected WEF chair, TSMC's extra $100bn, the EU's China duties, Lebanon's "day of
+rage", Somalia's cholera surge, the Billie Holiday pardon, Bitcoin toward $50,000 — every
+story verified against Reuters, BBC, AP, BLS, WHO, the Kyiv Independent, the Reserve Bank
+of India, Korea JoongAng Daily, Woolworths Group and the Bureau of Meteorology for
+4 December 2026 only.
 
 ## How it is built
 
