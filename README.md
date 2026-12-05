@@ -6,20 +6,24 @@
 
 A make.fun [news-image-20261204](https://make.fun/bounty/news-image-20261204) entry: the whole
 of one day's world news — Friday 4 December 2026 — summed up as a single broadsheet
-front page in one 1024×1024 image. **v5: 29 dated and sourced stories across 6 continents
+front page in one 1024×1024 image. **v6 (final): 29 dated and sourced stories across 6 continents
 and 13 regions, 13 drawn scenes, a numbered world map, a UTC day timeline, a numbers bar
-and a DATE CHECK box — v3's layout and visuals exactly (v4's visual enrichment reverted),
-with a second content iteration on top of v3.** v3 (v1's layout, five verified number-led
-stories swapped in) jumped to rank 1,345 / 12,803 at a 97.80% judge rate, from v1's
-5,887 / 12,406 (96.52%) and v2's 7,568 / 12,577 (95.98%) — so story selection was the
-key driver. v4 then tested richer visuals on v3's content and ranked WORSE, 2,553 / 13,032
-(97.46%), so v5 reverts v4's visuals and iterates content again: the five weakest remaining
-v3 stories (US arch blocked, France/Tesla driving approval, BBC licence-fee warning,
-Wall Street all-night trading, Starlink India norms) are replaced by five newly verified
-number-led Dec 4 stories — Canada adds 23,900 jobs (jobless 6.4%), Canada's Ivey PMI
-55.8 (four-month low), S&P 500 −1.47% to 7,297 with the Dow down 396, US consumer
-sentiment 55.7 (10-month high), Nikkei −2.70% to 59,944.73 (below 60,000) — and the
-numbers bar is rebuilt around the new figures. The footer still fits inside the page.
+and a DATE CHECK box — v3's exact story set, layout and visuals, restored.** v3 (v1's layout,
+five verified number-led stories swapped in) jumped to rank 1,345 / 12,803 at a 97.80% judge
+rate, from v1's 5,887 / 12,406 (96.52%) and v2's 7,568 / 12,577 (95.98%). v4 then tested
+richer visuals on v3's content and ranked WORSE, 2,553 / 13,032 (97.46%), and v5 tested a
+second round of number-led swaps on v3's layout and ranked MUCH worse, 8,384 / 13,144
+(95.80%) — the second swap round added repetitive secondary econ data (a third market drop,
+an obscure PMI) and cut variety. Number-led stories help only when they are the day's
+distinctive hard news, so v6 restores v3 as the final scoring version: v5's five swaps are
+reverted (the US arch blocked, France backing Tesla driving approval, the BBC licence-fee
+warning, Wall Street all-night trading and Starlink's India norms are back in) and the
+numbers bar is v3's again (−6,000 jobs, −5.01% KOSPI, −2.37% Nasdaq, 6.00% RBI repo,
+62 Papua dead, 14M Woolworths records, 41°C Sydney, 13 Kyiv dead). The only change on top
+of v3 is a safe legibility polish: wider cell padding, brighter labels and a touch more
+letter-spacing in the numbers bar, and wider letter-spacing on the DATE CHECK heading with
+a touch more side padding on its box — no text, figure, story, scene or layout position
+changes. The footer still fits inside the page.
 
 Lead: US forces hit a second Iranian sea drone suspected of laying mines in the Strait of
 Hormuz; the US shed 6,000 jobs in November against ~90,000 expected; the Nasdaq fell
